@@ -1,0 +1,28 @@
+INTEGRANTES DO GRUPO E DIVISÃO DO TRABALHO
+
+Projeto: PegaBus
+Global Solution 2026.2 — Cross-Platform Application Development (FIAP)
+Tema: Mobilidade em São Paulo com a API Olho Vivo (SPTrans)
+
+
+1) Gabriel Lima da Silva — RM 568436
+   Responsável por:
+   - Estrutura do projeto em React Native com Expo (Expo Router, TypeScript e ESLint);
+   - Cliente da API Olho Vivo: login com token e sessão por cookie, busca de linhas,
+     pontos da linha e previsão de chegada, com tratamento de erros e nova autenticação
+     quando a sessão expira;
+   - Tela de busca de linha e tela de pontos da linha com cálculo do ponto mais próximo
+     pelo GPS;
+   - Tela de acompanhamento: previsões atualizadas a cada 25 segundos, minutos até a
+     chegada e destaque dos veículos acessíveis;
+   - Aviso de chegada com notificação local, vibração e alerta em tela;
+   - Modo viagem com acompanhamento contínuo do GPS e aviso a 400 m do ponto de descida;
+   - Tela Sobre: configuração e teste do token, status das permissões e créditos da SPTrans;
+   - README com instruções de execução e documentação das decisões técnicas.
+
+
+2) Nicolas Araujo de Oliveira — RM 566780
+   Responsável por:
+   - Testes do app no celular real pelo Expo Go (GPS, previsões e notificações);
+   - Gravação do vídeo de demonstração com o app em execução;
+   - Revisão do README e das instruções de execução.
