@@ -1,13 +1,19 @@
 <div align="center">
 
-# PegaBus
+# 🚌 PegaBus
 
-**Seu ônibus de São Paulo em tempo real — e o aviso para descer no ponto certo.**
+<hr />
 
-`React Native` · `Expo SDK 58` · `TypeScript` · `API Olho Vivo — SPTrans`
+### Previsão de chegada de ônibus em São Paulo com a API Olho Vivo, GPS e notificações locais
 
-Projeto acadêmico da **FIAP** — Global Solution 2026.2
-*Cross-Platform Application Development*
+<img alt="React Native" src="https://img.shields.io/badge/React%20Native-0.88-61DAFB?style=flat-square&labelColor=20232A&logo=react&logoColor=61DAFB" />
+<img alt="Expo" src="https://img.shields.io/badge/Expo-SDK%2058-4630EB?style=flat-square&labelColor=181818&logo=expo&logoColor=white" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-6.0-3178C6?style=flat-square&labelColor=20232A&logo=typescript&logoColor=white" />
+<img alt="API Olho Vivo" src="https://img.shields.io/badge/API-Olho%20Vivo%20%C2%B7%20SPTrans-0F766E?style=flat-square&labelColor=20232A" />
+<img alt="Testado no Expo Go" src="https://img.shields.io/badge/testado-Expo%20Go-F59E0B?style=flat-square&labelColor=20232A" />
+<img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-2EA44F?style=flat-square&labelColor=20232A" />
+
+**Global Solution · Cross-Platform Application Development · FIAP**
 
 </div>
 
