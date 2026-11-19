@@ -16,13 +16,13 @@ Tema: Mobilidade em São Paulo com a API Olho Vivo (SPTrans)
    - Tela de acompanhamento: previsões atualizadas a cada 25 segundos, minutos até a
      chegada e destaque dos veículos acessíveis;
    - Aviso de chegada com notificação local, vibração e alerta em tela;
-   - Modo viagem com acompanhamento contínuo do GPS e aviso a 400 m do ponto de descida;
-   - Tela Sobre: configuração e teste do token, status das permissões e créditos da SPTrans;
-   - README com instruções de execução e documentação das decisões técnicas.
-
+  
 
 2) Nicolas Araujo de Oliveira — RM 566780
    Responsável por:
    - Testes do app no celular real pelo Expo Go (GPS, previsões e notificações);
    - Gravação do vídeo de demonstração com o app em execução;
    - Revisão do README e das instruções de execução.
+ - Modo viagem com acompanhamento contínuo do GPS e aviso a 400 m do ponto de descida;
+   - Tela Sobre: configuração e teste do token, status das permissões e créditos da SPTrans;
+   - README com instruções de execução e documentação das decisões técnicas.
